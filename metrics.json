@@ -1,0 +1,20 @@
+{
+  "mobilenet": {
+    "test_accuracy": 0.9720987677574158,
+    "forest_precision": 1.0,
+    "forest_recall": 0.9683257937431335,
+    "params_millions": 1.528106,
+    "size_mb": 6.246731,
+    "train_seconds": 192.43501448631287,
+    "train_kg_co2": 0.0007861701608069878
+  },
+  "resnet50": {
+    "test_accuracy": 0.9809876680374146,
+    "forest_precision": 0.9977220892906189,
+    "forest_recall": 0.9909502267837524,
+    "params_millions": 23.528522,
+    "size_mb": 94.432389,
+    "train_seconds": 353.2875280380249,
+    "train_kg_co2": 0.0023503912049931265
+  }
+}
