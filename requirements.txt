@@ -1,0 +1,9 @@
+torch
+torchvision
+streamlit
+pandas
+numpy
+pillow
+codecarbon
+anthropic
+requests
